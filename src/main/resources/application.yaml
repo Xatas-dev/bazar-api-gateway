@@ -66,6 +66,13 @@ spring:
               filters:
                 - StripPrefix=1
                 - PrefixPath=/api
+            - id: bazar-notification
+              uri: ${BAZAR_NOTIFICATION_URL}
+              predicates:
+                - Path=/notification/**
+              filters:
+                - StripPrefix=1
+                - PrefixPath=/api
           default-filters:
             - TokenRelay=
   threads:
