@@ -69,7 +69,7 @@ spring:
             - id: bazar-notification
               uri: ${BAZAR_NOTIFICATION_URL}
               predicates:
-                - Path=/notification/**
+                - Path=/bazar-notification/**
               filters:
                 - StripPrefix=1
                 - PrefixPath=/api
