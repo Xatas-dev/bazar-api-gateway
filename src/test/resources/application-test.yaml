@@ -61,6 +61,13 @@ spring:
               filters:
                 - StripPrefix=1
                 - PrefixPath=/api
+            - id: bazar-notification
+              uri: http://localhost:7085
+              predicates:
+                - Path=/bazar-notification/**
+              filters:
+                - StripPrefix=1
+                - PrefixPath=/api
 server:
   port: 3030
 logging:
