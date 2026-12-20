@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "org.bazar"
-version = "1.0.4"
+version = "1.0.5"
 description = "bazar-api-gateway"
 
 java {
